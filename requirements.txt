@@ -1,0 +1,6 @@
+vanna
+psycopg2-binary
+python-dotenv
+openai
+google-cloud-aiplatform
+google-generativeai
